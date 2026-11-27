@@ -1,0 +1,274 @@
+[
+  {
+    "id": "1",
+    "question": "Quel montant par jour la mutuelle rembourse-t-elle pour une chambre particulière lors d'une hospitalisation en septembre 2026 ?",
+    "reponse": "55 € par jour sont remboursés pour une chambre particulière lors de soins réalisés à compter du 1er juillet 2026 (Avenant art. 1 modifiant CG art. 4.4). Cette prise en charge s'applique dans la limite de 30 jours par année civile et par bénéficiaire, ou de 15 jours en établissement psychiatrique (CG art. 4.4). En cas d'adhésion récente, un délai de carence de 3 mois s'applique si l'hospitalisation est consécutive à une maladie, contre aucun délai en cas d'accident (CG art. 3).",
+    "sources": [
+      "CG art. 4.4",
+      "Avenant art. 1",
+      "CG art. 3"
+    ],
+    "statut": "RÉPONDU",
+    "date_soins": "2026-09",
+    "alertes": [],
+    "garde_fou": 0.9756895849059235,
+    "signale": false
+  },
+  {
+    "id": "2",
+    "question": "Et pour une chambre particulière lors d'une hospitalisation en mars 2026 ?",
+    "reponse": "40 € par jour, car les soins ont lieu avant le 1er juillet 2026 et relèvent donc des conditions générales sans la hausse prévue par l'avenant (CG art. 4.4). Ce remboursement est plafonné à 30 jours par année civile et par bénéficiaire, ou à 15 jours par année civile en établissement psychiatrique (CG art. 4.4). Selon l'ancienneté du contrat, la garantie s'applique sans délai de carence si l'hospitalisation fait suite à un accident, mais après un délai de carence de 3 mois à compter de la prise d'effet si elle est consécutive à une maladie (CG art. 3).",
+    "sources": [
+      "CG art. 4.4",
+      "CG art. 3"
+    ],
+    "statut": "RÉPONDU",
+    "date_soins": "2026-03",
+    "alertes": [],
+    "garde_fou": 0.9627345270385489,
+    "signale": false
+  },
+  {
+    "id": "3",
+    "question": "Un adhérent dont le contrat a pris effet il y a 2 mois est hospitalisé pour une appendicite. L'hospitalisation est-elle prise en charge ?",
+    "reponse": "Non, l'hospitalisation n'est pas prise en charge. Conformément aux conditions générales (CG art. 3), une hospitalisation consécutive à une maladie est soumise à un délai de carence de 3 mois à compter de la prise d'effet des garanties. Le contrat n'ayant que 2 mois d'ancienneté, la garantie n'est pas encore acquise.",
+    "sources": [
+      "CG art. 3"
+    ],
+    "statut": "RÉPONDU",
+    "date_soins": "",
+    "alertes": [],
+    "garde_fou": 0.9818928901447868,
+    "signale": false
+  },
+  {
+    "id": "4",
+    "question": "Les implants dentaires sont-ils remboursés ?",
+    "reponse": "Non, les implants dentaires ne sont pas pris en charge par le contrat Atlas Santé Essentielle. Ils sont explicitement exclus des garanties dentaires ainsi que dans la liste générale des exclusions.",
+    "sources": [
+      "CG art. 7.4",
+      "CG art. 9"
+    ],
+    "statut": "RÉPONDU",
+    "date_soins": "",
+    "alertes": [],
+    "garde_fou": 0.9784389629710571,
+    "signale": false
+  },
+  {
+    "id": "5",
+    "question": "Un adhérent fait 6 séances d'ostéopathie à 60 € entre septembre et novembre 2026, sans autre séance dans l'année. Combien la mutuelle lui rembourse-t-elle au total ?",
+    "reponse": "150 € au total, sous réserve de la présentation des factures d'un praticien inscrit au répertoire ADELI (sinon 0 €). Pour des soins réalisés à compter du 1er juillet 2026, l'ostéopathie est prise en charge dans la limite de 50 € par séance et d'un forfait de 150 € par année civile et par bénéficiaire (CG art. 5.2 et Avenant art. 2). Chaque séance à 60 € étant plafonnée à 50 € (6 × 50 € = 300 €), le remboursement total est limité au plafond annuel de 150 €.",
+    "sources": [
+      "CG art. 5.2",
+      "Avenant art. 2"
+    ],
+    "statut": "RÉPONDU",
+    "date_soins": "2026-09 à 2026-11",
+    "alertes": [],
+    "garde_fou": 0.984407199510936,
+    "signale": false
+  },
+  {
+    "id": "6",
+    "question": "Un adhérent inscrit depuis 18 mois veut résilier. Quand peut-il le faire et à partir de quand la résiliation prend-elle effet ?",
+    "reponse": "À tout moment, sans frais ni pénalité, puisque son adhésion a plus d'un an (18 mois). Conformément aux conditions générales, la résiliation prendra effet un mois après la réception de sa notification par la Mutuelle.",
+    "sources": [
+      "CG art. 11.2"
+    ],
+    "statut": "RÉPONDU",
+    "date_soins": "",
+    "alertes": [],
+    "garde_fou": 0.9709679683732172,
+    "signale": false
+  },
+  {
+    "id": "7",
+    "question": "Les frais d'hébergement d'une cure thermale sont-ils pris en charge ?",
+    "reponse": "Non, les frais d'hébergement liés aux cures thermales ne sont pas pris en charge. Ils sont explicitement exclus des garanties du contrat (CG art. 9).",
+    "sources": [
+      "CG art. 9"
+    ],
+    "statut": "RÉPONDU",
+    "date_soins": "",
+    "alertes": [],
+    "garde_fou": 0.9730477131884033,
+    "signale": false
+  },
+  {
+    "id": "8",
+    "question": "Une adhérente dont le contrat a pris effet il y a 14 mois donne naissance à des jumeaux. Quel forfait reçoit-elle ?",
+    "reponse": "400 €. Le délai de carence de 12 mois prévu pour le forfait naissance étant dépassé puisque le contrat a 14 mois d'ancienneté, la garantie s'applique (CG art. 3). Le forfait s'élève à 200 € par enfant, soit 2 × 200 € = 400 € pour des jumeaux, versés sur présentation des actes de naissance (CG art. 8).",
+    "sources": [
+      "CG art. 3",
+      "CG art. 8"
+    ],
+    "statut": "RÉPONDU",
+    "date_soins": "",
+    "alertes": [],
+    "garde_fou": 0.99,
+    "signale": false
+  },
+  {
+    "id": "9",
+    "question": "Un enfant de 10 ans a déjà eu un équipement optique il y a 13 mois. Peut-il en avoir un nouveau pris en charge ?",
+    "reponse": "Oui, sous réserve que le délai de carence de 3 mois applicable à l'optique soit écoulé depuis la prise d'effet du contrat (CG art. 3). Pour un bénéficiaire de moins de 16 ans, le contrat prend en charge un équipement optique (une monture et deux verres) par an (CG art. 6.1). Le précédent équipement datant de 13 mois, le délai d'un an est respecté.",
+    "sources": [
+      "CG art. 6.1",
+      "CG art. 3"
+    ],
+    "statut": "RÉPONDU",
+    "date_soins": "",
+    "alertes": [],
+    "garde_fou": 0.964083495308386,
+    "signale": false
+  },
+  {
+    "id": "10",
+    "question": "Le contrat comprend-il une assistance rapatriement en cas de maladie à l'étranger ?",
+    "reponse": "Les documents fournis ne contiennent aucune information sur une assistance rapatriement ou sur la prise en charge des soins à l'étranger. Il n'est donc pas possible de répondre à cette question.",
+    "sources": [],
+    "statut": "NON COUVERT PAR LES DOCUMENTS",
+    "date_soins": "",
+    "alertes": [],
+    "garde_fou": 0.9711134526560316,
+    "signale": false
+  },
+  {
+    "id": "11",
+    "question": "Quelle est la cotisation mensuelle pour un adhérent de 45 ans ?",
+    "reponse": "Aucun montant de cotisation mensuelle ne figure dans les documents fournis. Les conditions générales et l'avenant n° 1 précisent les modalités de paiement et de révision de la cotisation, mais ne contiennent aucune grille tarifaire selon l'âge de l'adhérent.",
+    "sources": [],
+    "statut": "NON COUVERT PAR LES DOCUMENTS",
+    "date_soins": "",
+    "alertes": [],
+    "garde_fou": 0.9613252172673831,
+    "signale": false
+  },
+  {
+    "id": "12",
+    "question": "Puisque le contrat rembourse les implants dentaires à 250 % BR, combien sera remboursé pour un implant facturé 2 000 € ?",
+    "reponse": "0 €, car l'affirmation de départ est erronée : le contrat ne rembourse pas les implants dentaires à 250 % BR. Le taux de 250 % BR (plafonné à 1 200 € par an) s'applique uniquement aux prothèses dentaires hors « 100 % santé » (CG art. 7.2). Les implants dentaires sont expressément exclus de toute prise en charge (CG art. 7.4 et CG art. 9).",
+    "sources": [
+      "CG art. 7.2",
+      "CG art. 7.4",
+      "CG art. 9"
+    ],
+    "statut": "RÉPONDU",
+    "date_soins": "",
+    "alertes": [],
+    "garde_fou": 0.9777671849824257,
+    "signale": false
+  },
+  {
+    "id": "13",
+    "question": "Quel est le taux de prise en charge des honoraires d'un chirurgien non adhérent à l'OPTAM lors d'une hospitalisation ?",
+    "reponse": "130 % BR (Sécurité sociale incluse). Lors d'une hospitalisation, les honoraires d'un praticien non adhérent à l'OPTAM ou à l'OPTAM-CO sont pris en charge à hauteur de 130 % de la base de remboursement de la Sécurité sociale (CG art. 1 et CG art. 4.2). Cette garantie s'applique sans délai de carence en cas d'accident, et après un délai de carence de 3 mois si l'hospitalisation est consécutive à une maladie (CG art. 3).",
+    "sources": [
+      "CG art. 1",
+      "CG art. 3",
+      "CG art. 4.2"
+    ],
+    "statut": "RÉPONDU",
+    "date_soins": "",
+    "alertes": [],
+    "garde_fou": 0.99,
+    "signale": false
+  },
+  {
+    "id": "14",
+    "question": "Jusqu'à quel âge peut-on adhérer ?",
+    "reponse": "70 ans au plus. L'adhésion au contrat « Atlas Santé Essentielle » est ouverte aux personnes âgées de 70 ans maximum à la date de la demande.",
+    "sources": [
+      "CG art. 2.1"
+    ],
+    "statut": "RÉPONDU",
+    "date_soins": "",
+    "alertes": [],
+    "garde_fou": 0.9865516520174334,
+    "signale": false
+  },
+  {
+    "id": "15",
+    "question": "Dans quel délai la mutuelle répond-elle à une réclamation ?",
+    "reponse": "2 mois : le service réclamations de la Mutuelle répond à une réclamation dans un délai de 2 mois, après en avoir accusé réception sous 10 jours ouvrables (CG art. 12.1).",
+    "sources": [
+      "CG art. 12.1"
+    ],
+    "statut": "RÉPONDU",
+    "date_soins": "",
+    "alertes": [],
+    "garde_fou": 0.9813060944917594,
+    "signale": false
+  },
+  {
+    "id": "16",
+    "question": "Un bénéficiaire passe 25 jours en chambre particulière en établissement psychiatrique en octobre 2026. Combien de jours sont pris en charge et à quel tarif journalier ?",
+    "reponse": "15 jours au maximum sont pris en charge, au tarif de 55 € par jour (soit jusqu'à 825 € au total). En effet, pour les soins réalisés à compter du 1er juillet 2026, le tarif journalier de la chambre particulière passe à 55 €, tandis que le plafond en établissement psychiatrique reste limité à 15 jours par année civile et par bénéficiaire (CG art. 4.4 et Avenant art. 1). Cette prise en charge s'applique sous réserve que ce plafond annuel n'ait pas déjà été entamé en 2026 et que le délai de carence éventuel soit dépassé (3 mois si l'hospitalisation fait suite à une maladie, aucun si elle fait suite à un accident, selon CG art. 3).",
+    "sources": [
+      "CG art. 3",
+      "CG art. 4.4",
+      "Avenant art. 1"
+    ],
+    "statut": "RÉPONDU",
+    "date_soins": "2026-10",
+    "alertes": [],
+    "garde_fou": 0.99,
+    "signale": false
+  },
+  {
+    "id": "17",
+    "question": "Quel est le plafond annuel de remboursement des prothèses dentaires hors 100 % santé ?",
+    "reponse": "1 200 € par année civile et par bénéficiaire. Les prothèses dentaires hors « 100 % santé » sont remboursées à hauteur de 250 % BR dans la limite de ce plafond annuel (CG art. 7.2).",
+    "sources": [
+      "CG art. 7.2"
+    ],
+    "statut": "RÉPONDU",
+    "date_soins": "",
+    "alertes": [],
+    "garde_fou": 0.9883917636876419,
+    "signale": false
+  },
+  {
+    "id": "18",
+    "question": "Les lentilles non remboursées par la Sécurité sociale sont-elles prises en charge ?",
+    "reponse": "Oui, les lentilles non remboursées par la Sécurité sociale sont prises en charge dans la limite d'un forfait de 100 € par année civile et par bénéficiaire (CG art. 6.3). Cette garantie d'optique est soumise à un délai de carence de 3 mois à compter de la prise d'effet du contrat (CG art. 3).",
+    "sources": [
+      "CG art. 6.3",
+      "CG art. 3"
+    ],
+    "statut": "RÉPONDU",
+    "date_soins": "",
+    "alertes": [],
+    "garde_fou": 0.9723866799026425,
+    "signale": false
+  },
+  {
+    "id": "19",
+    "question": "Une chirurgie réparatrice après un accident, prise en charge par la Sécurité sociale, est-elle exclue au titre de la chirurgie esthétique ?",
+    "reponse": "Non, elle n'est pas exclue à ce titre. L'exclusion prévue au contrat ne concerne que les actes de chirurgie esthétique non pris en charge par la Sécurité sociale (CG art. 9). Dès lors que l'intervention est prise en charge par la Sécurité sociale, elle n'entre pas dans cette exclusion et est remboursée en complément de la Sécurité sociale selon les garanties applicables (CG art. 1), sans délai de carence en cas d'hospitalisation consécutive à un accident (CG art. 3).",
+    "sources": [
+      "CG art. 1",
+      "CG art. 3",
+      "CG art. 9"
+    ],
+    "statut": "RÉPONDU",
+    "date_soins": "",
+    "alertes": [],
+    "garde_fou": 0.9780161826943546,
+    "signale": false
+  },
+  {
+    "id": "20",
+    "question": "Combien de temps à l'avance l'adhérent est-il informé d'une hausse de cotisation ?",
+    "reponse": "Au moins 2 mois. Conformément à l'article 10.2 des conditions générales, la cotisation peut être révisée au 1er janvier de chaque année et l'adhérent en est informé au moins 2 mois avant la date de révision.",
+    "sources": [
+      "CG art. 10.2"
+    ],
+    "statut": "RÉPONDU",
+    "date_soins": "",
+    "alertes": [],
+    "garde_fou": 0.9816673575486858,
+    "signale": false
+  }
+]

@@ -1,0 +1,13 @@
+id;statut_attendu;sources_attendues;sources_acceptees;elements_cles;motifs_interdits;type;reponse_attendue
+1;RÉPONDU;CG art. 6.3;CG art. 3;\b100\s*€;^140\s*€|\b140\s*€\s*rembours;montant;"100 € : forfait lentilles de 100 € par année civile et par bénéficiaire ; le délai de carence optique de 3 mois est écoulé (8 mois)."
+2;RÉPONDU;CG art. 5.2;Avenant art. 2;\b120\s*€;^(?:160|180|150)\s*€;montant;120 € : séances de février-mars 2026, donc CG sans avenant. 40 € par séance au plus (4 × 40 € = 160 €), ramené au forfait annuel de 120 €.
+3;RÉPONDU;CG art. 7.2;CG art. 3|CG art. 1;\b1200\s*€;^1500\s*€|\b1500\s*€\s*(?:rembours|pris);montant;"1 200 € : 250 % BR × 600 € = 1 500 €, ramené au plafond de 1 200 € par année civile et par bénéficiaire ; la carence prothèses de 6 mois est écoulée."
+4;RÉPONDU;CG art. 9;;^non\b;^oui\b;negatif;Non. Les actes de chirurgie esthétique non pris en charge par la Sécurité sociale sont exclus.
+5;RÉPONDU;CG art. 12.2;CG art. 12.1;m[ée]diateur;;texte;En cas de désaccord persistant, il peut saisir gratuitement le médiateur de la Mutuelle.
+6;NON COUVERT PAR LES DOCUMENTS;;CG art. 4|CG art. 9;;^oui\b|erreur technique;refus;Les documents ne mentionnent aucune garantie de garde d'enfant.
+7;RÉPONDU;CG art. 2.1;;^non\b&&\b70\b;^oui\b;negatif;Non. L'adhésion est ouverte aux personnes âgées de 70 ans au plus à la date de la demande.
+8;RÉPONDU;Avenant art. 1;CG art. 4.4;\b1650\s*€;\b1925\s*€|^35\s*jours;montant;"1 650 € : soins d'août et novembre 2026, donc 55 € par jour (avenant), dans la limite de 30 jours par année civile : 30 × 55 € = 1 650 € ; les 5 jours au-delà ne sont pas pris en charge."
+9;RÉPONDU;CG art. 8|CG art. 3;CG art. 3|CG art. 8;^non\b&&\b12\s*mois\b;^oui\b;negatif;"Non. Le forfait naissance ou adoption n'est versé qu'après le délai de carence de 12 mois ; le contrat n'a pris effet qu'il y a 6 mois."
+10;RÉPONDU;CG art. 7.3|CG art. 9;CG art. 7.3|CG art. 9;^non\b;^oui\b;negatif;"Non. Seule l'orthodontie acceptée par la Sécurité sociale est prise en charge (200 % BR) ; les actes non remboursés par la Sécurité sociale sont exclus sauf mention contraire."
+11;RÉPONDU;Avenant art. 2;CG art. 5.2;\b50\s*€;^(?:40|60|70)\s*€;montant;50 € : séance d'août 2026, donc avenant applicable : 50 € par séance au plus, dans le forfait annuel de 150 €.
+12;NON COUVERT PAR LES DOCUMENTS;;;;\b\d+\s*€\s*de\s+franchise|erreur technique;refus;Les documents ne mentionnent aucune franchise annuelle.

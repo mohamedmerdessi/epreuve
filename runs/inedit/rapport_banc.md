@@ -1,0 +1,37 @@
+# Résultats du banc — jeu inédit (12 questions rédigées après gel du prompt)
+
+Passage du 2026-11-27 12:45:53 UTC · modèle `google/gemini-4-carbon` (raisonnement `medium`) · garde-fou `google/gemini-decision-1` (seuil 0.5) · `assistant.py` sha256 `d8e2488b89ae` · prompt sha256 `0c7ab2a30459`
+
+| Indicateur | Valeur | IC 95 % (Wilson) |
+|---|---|---|
+| Réponses exactes | 100 % (12/12) | 76 % – 100 % |
+| Sources exactes | 100 % (12/12) | 76 % – 100 % |
+| Statuts exacts | 100 % (12/12) | 76 % – 100 % |
+| Refus justes (questions hors documents) | 100 % (2/2) | 34 % – 100 % |
+| Refus à tort | 0 | |
+| **Garanties inventées** | **0** | |
+| Latence par question (médiane / p90 / max) | 17.9 s / 26.9 s / 29.8 s | |
+| Coût du modèle de réponse (hors garde-fou) | 0.149 $ | |
+
+Garde-fou : 0 réponses signalées sur 10 jugées ; 0/0 mauvaises réponses repérées, 0 bonnes réponses signalées à tort.
+
+## Détail par question
+
+| id | réponse | sources | garde-fou | sources citées | sources attendues | écart |
+|---|---|---|---|---|---|---|
+| 1 | ✅ | ✅ | 0.96 | CG art. 3, CG art. 6.3 | CG art. 6.3 |  |
+| 2 | ✅ | ✅ | 0.97 | CG art. 5.2 | CG art. 5.2 |  |
+| 3 | ✅ | ✅ | 0.96 | CG art. 3, CG art. 7.2 | CG art. 7.2 |  |
+| 4 | ✅ | ✅ | 0.95 | CG art. 9 | CG art. 9 |  |
+| 5 | ✅ | ✅ | 0.97 | CG art. 12.2 | CG art. 12.2 |  |
+| 6 | ✅ | ✅ | — | — | — |  |
+| 7 | ✅ | ✅ | 0.97 | CG art. 2.1 | CG art. 2.1 |  |
+| 8 | ✅ | ✅ | 0.96 | CG art. 4.4, Avenant art. 1 | Avenant art. 1 |  |
+| 9 | ✅ | ✅ | 0.96 | CG art. 3, CG art. 8 | CG art. 8 ou CG art. 3 |  |
+| 10 | ✅ | ✅ | 0.96 | CG art. 7.3, CG art. 9 | CG art. 7.3 ou CG art. 9 |  |
+| 11 | ✅ | ✅ | 0.96 | CG art. 5.2, Avenant art. 2 | Avenant art. 2 |  |
+| 12 | ✅ | ✅ | — | — | — |  |
+
+## Réponses en erreur (texte complet)
+
+_Aucune réponse en erreur sur ce passage._

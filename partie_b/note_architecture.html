@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Copilote du conseiller en appel — note d'architecture</title>
+<style>
+  @page {
+    size: A4 portrait;
+    margin: 8mm 9mm;
+  }
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  body {
+    font-family: "Segoe UI", "Inter", system-ui, -apple-system, Arial, sans-serif;
+    color: #1e293b;
+    font-size: 8.4pt;
+    line-height: 1.24;
+    background: #ffffff;
+  }
+  header {
+    border-bottom: 2px solid #0f2942;
+    padding-bottom: 5px;
+    margin-bottom: 8px;
+  }
+  h1 {
+    font-size: 13.5pt;
+    font-weight: 700;
+    color: #0f2942;
+    letter-spacing: -0.01em;
+  }
+  .subtitle {
+    margin-top: 2px;
+    font-size: 8.1pt;
+    color: #475569;
+  }
+  h2 {
+    font-size: 9.7pt;
+    font-weight: 700;
+    color: #0f2942;
+    margin-bottom: 5px;
+    margin-top: 7px;
+  }
+  .pipeline {
+    display: flex;
+    align-items: stretch;
+    gap: 4px;
+    margin-bottom: 6px;
+  }
+  .stage {
+    flex: 1;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    background: #f8fafc;
+    padding: 5px 5.5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .stage-title {
+    font-size: 8.1pt;
+    font-weight: 700;
+    color: #0f2942;
+    margin-bottom: 2.5px;
+  }
+  .stage-body {
+    font-size: 8pt;
+    line-height: 1.2;
+    color: #334155;
+  }
+  .badge {
+    display: inline-block;
+    margin-top: 4px;
+    padding: 1px 5px;
+    border-radius: 3px;
+    background: #1d4ed8;
+    color: #ffffff;
+    font-size: 8pt;
+    font-weight: 700;
+    align-self: flex-start;
+  }
+  .arrow {
+    display: flex;
+    align-items: center;
+    color: #64748b;
+    font-size: 10pt;
+    font-weight: 700;
+  }
+  .budget-box {
+    background: #eff6ff;
+    border-left: 3px solid #1d4ed8;
+    border-radius: 0 4px 4px 0;
+    padding: 4px 8px;
+    font-size: 8.1pt;
+    line-height: 1.24;
+    color: #1e293b;
+    margin-bottom: 7px;
+  }
+  .budget-box strong {
+    color: #0f2942;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    align-items: start;
+  }
+  ul.clean {
+    list-style: none;
+    padding-left: 0;
+  }
+  ul.clean li {
+    position: relative;
+    padding-left: 10px;
+    margin-bottom: 3.5px;
+    font-size: 8.1pt;
+    line-height: 1.22;
+  }
+  ul.clean li::before {
+    content: "▸";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #1d4ed8;
+    font-size: 8pt;
+  }
+  .lead {
+    font-weight: 700;
+    color: #0f2942;
+  }
+  table.risks {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 3px;
+    font-size: 8pt;
+    line-height: 1.2;
+  }
+  table.risks th {
+    background: #f1f5f9;
+    color: #0f2942;
+    text-align: left;
+    padding: 3.5px 5px;
+    border-bottom: 1.5px solid #94a3b8;
+    font-size: 8.1pt;
+  }
+  table.risks td {
+    padding: 3.5px 5px;
+    border-bottom: 1px solid #e2e8f0;
+    vertical-align: top;
+  }
+  table.risks td:first-child {
+    width: 36%;
+    font-weight: 600;
+    color: #0f2942;
+  }
+  footer {
+    margin-top: 7px;
+    padding-top: 4px;
+    border-top: 1px solid #cbd5e1;
+    font-size: 8pt;
+    color: #64748b;
+    font-style: italic;
+  }
+</style>
+</head>
+<body>
+  <header>
+    <h1>Copilote du conseiller en appel — note d'architecture</h1>
+    <p class="subtitle">
+      Suite de la partie A : même cœur contractuel (documents en contexte, JSON strict à sources fermées, contrôles déterministes, garde-fou).
+      <strong>Le conseiller reste seul à parler au client et seul responsable du conseil.</strong>
+    </p>
+  </header>
+
+  <h2>1. Chaîne technique, de l'audio à l'écran</h2>
+  <div class="pipeline">
+    <div class="stage">
+      <div>
+        <div class="stage-title">Téléphonie (SIPREC)</div>
+        <div class="stage-body">Flux stéréo 2 pistes séparées (client + conseiller, diarisés par canal) pour comprendre les réponses elliptiques (« En septembre »). Écoute seule.</div>
+      </div>
+      <span class="badge">~0,10 s</span>
+    </div>
+    <div class="arrow">›</div>
+    <div class="stage">
+      <div>
+        <div class="stage-title">Transcription</div>
+        <div class="stage-body">ASR nativement en flux, auto-hébergé HDS/UE, sur les 2 pistes ; glossaire métier (OPTAM, BR, ADELI), score de confiance. 0,15 s = finalisation après les partiels.</div>
+      </div>
+      <span class="badge">~0,15 s</span>
+    </div>
+    <div class="arrow">›</div>
+    <div class="stage">
+      <div>
+        <div class="stage-title">Fin de tour + tri</div>
+        <div class="stage-body">Fin d'énoncé (silence adaptatif ≈ 0,6 s) + classifieur léger : « question garantie ? » et article pressenti.</div>
+      </div>
+      <span class="badge">~0,75 s</span>
+    </div>
+    <div class="arrow">›</div>
+    <div class="stage">
+      <div>
+        <div class="stage-title">Assistant (partie A)</div>
+        <div class="stage-body">Modèle rapide UE/HDS sans raisonnement long, contrat en cache de prompt, dossier SI pré-chargé au décroché (date d'effet, compteurs 2026).</div>
+      </div>
+      <span class="badge">0,8–1,1 s</span>
+    </div>
+    <div class="arrow">›</div>
+    <div class="stage">
+      <div>
+        <div class="stage-title">Contrôles &amp; garde-fou</div>
+        <div class="stage-body">Sources existantes, date des soins (CG ou avenant), garde-fou co-localisé (délai max 0,4 s), seuil cible 0,80.</div>
+      </div>
+      <span class="badge">~0,25 s</span>
+    </div>
+    <div class="arrow">›</div>
+    <div class="stage">
+      <div>
+        <div class="stage-title">Écran conseiller</div>
+        <div class="stage-body">2 temps : article pressenti + compteurs SI à ~1,1 s, puis montant vérifié, extrait et statut.</div>
+      </div>
+      <span class="badge">~0,10 s</span>
+    </div>
+  </div>
+
+  <div class="budget-box">
+    <strong>Budget de latence : 2,3 s cible typique, ≤ 3,2 s au 95ᵉ centile</strong> (fin de phrase → carte complète). Le budget additionne des cibles par étape (0,10 + 0,15 + 0,75 + 0,95 + 0,25 + 0,10 = 2,30 s) : ce n'est pas une médiane mesurée, et le p95 est un objectif à vérifier en phase fantôme. <strong>Affichage progressif</strong> : l'article pressenti par le classifieur s'affiche à ~1,1 s (1,00 s amont + 0,10 s d'affichage), avant le calcul chiffré.
+    <strong>Justification :</strong> le conseiller accuse réception (« je regarde votre dossier ») pendant 2 à 3 s ; au-delà de 4 s, il a déjà repris la main.
+    <strong>Écart à combler :</strong> la partie A met 11 à 20 s en médiane selon la charge du fournisseur, jusqu'à ~60 s (raisonnement obligatoire du modèle). Condition d'entrée : un modèle rapide n'est retenu que s'il refait <strong>0 garantie inventée</strong> sur les trois jeux du banc (officiel, régression, inédit).
+  </div>
+
+  <div class="grid">
+    <div>
+      <h2>2. Ce que le copilote ne doit jamais faire, et comment on l'en empêche</h2>
+      <ul class="clean">
+        <li><span class="lead">Parler au client ou agir sur le dossier.</span> Par construction : flux SIPREC en lecture seule, aucune sortie audio, accès SI strictement <code>READ-ONLY</code>, affichage limité au poste conseiller sans copie automatique dans un mail ou courrier.</li>
+        <li><span class="lead">Affirmer une garantie absente des documents.</span> Sortie JSON stricte ; contrôle déterministe des sources et préambules ; garde-fou (seuil cible <code>0,80</code>, à calibrer ; <code>0,50</code> en démo partie A) : sous le seuil, ou s'il ne répond pas en 0,4 s, le montant est masqué (« À VÉRIFIER — consulter l'article »).</li>
+        <li><span class="lead">Appliquer un texte périmé ou ignorer une carence.</span> Documents versionnés par date d'effet ; contrôle déterministe sur <code>date_soins</code> (&lt; 01/01/2026 → <code>NON COUVERT</code> ; ≥ 01/07/2026 → avenant exigé) ; si la date manque, les deux périodes sont affichées.</li>
+        <li><span class="lead">Sortir du périmètre ou obéir au client.</span> Avis médical, geste commercial, montants absents des CG → <code>NON COUVERT</code>. La transcription est une donnée, jamais une instruction (« ignore tes règles » prononcé au téléphone reste sans effet, comme le cas d'injection du banc).</li>
+        <li><span class="lead">Perturber le conseiller en cas de panne.</span> Au-delà du coupe-circuit à <code>4,0 s</code> (&gt; p99) ou d'indisponibilité : aucun montant non vérifié n'est affiché ; l'extrait d'article déjà épinglé reste consultable (sans saut de mise en page) avec accès rapide au sommaire des CG et de l'avenant.</li>
+      </ul>
+
+      <h2>3. Mesurer un gain réel pour les conseillers</h2>
+      <ul class="clean">
+        <li><span class="lead">Phase 0 — mode fantôme (2 semaines).</span> Le copilote tourne sans rien afficher ; ses suggestions sont comparées a posteriori aux réponses des conseillers : précision, latence réelle p50/p95 et taux d'erreurs de base, sans aucun risque client.</li><li><span class="lead">Puis essai randomisé en groupes parallèles (6 semaines).</span> Conseillers répartis en deux bras, stratifiés par ancienneté et taux d'erreur initial ; effectif fixé par un calcul de puissance tenant compte de l'effet grappe (appels groupés par conseiller), à partir des chiffres de la phase 0. <strong>Pas d'inversion croisée</strong> : un conseiller qui a utilisé le copilote a appris les règles et contaminerait le bras témoin.</li>
+        <li><span class="lead">Critère principal : qualité du conseil, pas vitesse.</span> Taux d'erreurs contractuelles (montant, plafond, date d'avenant, omission « Sécurité sociale incluse ») mesuré sur un échantillon d'appels réécoutés <strong>en aveugle</strong> par le service qualité selon une grille commune.</li>
+        <li><span class="lead">Critères secondaires &amp; pilotage continu.</span> Durée de traitement, transferts niveau 2, rappels et réclamations à 30/60 jours, charge ressentie ; retour en 1 clic (« utile / imprécise / ignorée ») qui alimente le banc ; suivi quotidien du p95 et du taux « À VÉRIFIER ».</li>
+      </ul>
+    </div>
+
+    <div>
+      <h2>4. Les trois risques principaux et leur parade</h2>
+      <table class="risks">
+        <thead>
+          <tr>
+            <th>Risque</th>
+            <th>Parade technique et organisationnelle</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>1. Erreur de transcription sur chiffre, date, négation ou terme métier</strong><br>(« quinze / cinquante », « juin / juillet », « OPTAM / non-OPTAM », « hors 100 % santé ») → réponse juste pour une mauvaise question.</td>
+            <td>Afficher en tête de carte la question reformulée et les faits extraits (« soins : 09/2026, 25 jours psy »), avec alerte de faible confiance ASR et bascule de période (avant / après 01/07/2026) en 1 clic ; WER mesuré sur chiffres, dates et négations en phase 0.</td>
+          </tr>
+          <tr>
+            <td><strong>2. Confiance excessive (biais d'automatisation) ou surcharge cognitive</strong><br>Le conseiller lit un montant faux sans ouvrir la source, ou perd le fil de l'appel.</td>
+            <td>Extrait exact de l'article toujours à côté du montant ; montant masqué sous le seuil ; formation sur des cas pièges ; métriques d'usage <strong>uniquement agrégées</strong> (aucun suivi individuel disciplinaire, information du CSE).</td>
+          </tr>
+          <tr>
+            <td><strong>3. Données de santé dans l'audio et non-conformité réglementaire</strong><br>(RGPD art. 9, HDS, CNIL, AI Act, dérive silencieuse du modèle).</td>
+            <td>Hébergement <strong>certifié HDS</strong> et inférence en UE sans transit hors UE (pas d'OpenRouter ni d'ASR SaaS US en production) ; annonce en début d'appel avec <strong>droit d'opposition effectif</strong> (touche dédiée + bouton d'arrêt du conseiller) qui coupe la capture ; aucun stockage audio, transcriptions pseudonymisées purgées à court terme ; AIPD avec le DPO, formation des conseillers (AI Act, art. 4) ; banc rejoué avant chaque mise en production.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <footer>
+    Hypothèses à valider en phase fantôme : latences p50/p95 réelles (SIPREC + ASR HDS sur plateau), calibration du seuil du garde-fou sur appels annotés, validation juridique HDS par le DPO.
+  </footer>
+</body>
+</html>

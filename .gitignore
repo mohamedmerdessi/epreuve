@@ -1,0 +1,6 @@
+.env
+# sujet de l'épreuve : document du recruteur, pas à publier
+Epreuve_Ingenieur_IA_Sujet_candidat.docx
+__pycache__/
+*.pyc
+.pytest_cache/

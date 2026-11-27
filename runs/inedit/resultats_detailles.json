@@ -1,0 +1,292 @@
+{
+  "meta": {
+    "horodatage_utc": "2026-11-27 12:45:53",
+    "modele_demande": "google/gemini-4-carbon",
+    "garde_fou": "google/gemini-decision-1",
+    "seuil_garde_fou": 0.5,
+    "effort_raisonnement": "medium",
+    "max_tokens": 8192,
+    "sha256_assistant_py": "d8e2488b89ae",
+    "sha256_prompt": "0c7ab2a30459"
+  },
+  "resultats": [
+    {
+      "id": "1",
+      "question": "Une adhérente dont le contrat a pris effet il y a 8 mois achète des lentilles pour 140 € en mai 2026, sans autre achat de lentilles dans l'année. Combien la mutuelle rembourse-t-elle ?",
+      "reponse": "100 €. Le délai de carence de 3 mois en optique étant dépassé après 8 mois de prise d'effet du contrat, la garantie s'applique (CG art. 3). Les lentilles, y compris non remboursées par la Sécurité sociale, sont prises en charge via un forfait plafonné à 100 € par année civile et par bénéficiaire, soit 100 € remboursés sur les 140 € dépensés (CG art. 6.3).",
+      "sources": [
+        "CG art. 3",
+        "CG art. 6.3"
+      ],
+      "statut": "RÉPONDU",
+      "date_soins": "2026-05",
+      "alertes": [],
+      "garde_fou": 0.9558113458193126,
+      "reponse_brute": "",
+      "latence_s": 26.86,
+      "bloque_garde_fou": false,
+      "meta": {
+        "modele_servi": "google/gemini-4-carbon",
+        "fournisseur": "Google AI Studio",
+        "jetons_entree": 4039,
+        "jetons_sortie": 693,
+        "cout_usd": 0.01485792
+      },
+      "signale": false
+    },
+    {
+      "id": "2",
+      "question": "Un adhérent fait 4 séances de chiropraxie à 45 € en février et mars 2026 chez un praticien inscrit au répertoire ADELI, sans autre séance dans l'année. Combien la mutuelle rembourse-t-elle au total ?",
+      "reponse": "120 €. Pour des soins réalisés avant le 1er juillet 2026, chaque séance de chiropraxie à 45 € chez un praticien inscrit au répertoire ADELI est remboursée dans la limite de 40 € par séance, soit 160 € pour les 4 séances (4 × 40 €). Ce montant est toutefois plafonné au forfait annuel de 120 € par bénéficiaire.",
+      "sources": [
+        "CG art. 5.2"
+      ],
+      "statut": "RÉPONDU",
+      "date_soins": "2026-02 à 2026-03",
+      "alertes": [],
+      "garde_fou": 0.9709384048873154,
+      "reponse_brute": "",
+      "latence_s": 16.58,
+      "bloque_garde_fou": false,
+      "meta": {
+        "modele_servi": "google/gemini-4-carbon",
+        "fournisseur": "Google",
+        "jetons_entree": 4040,
+        "jetons_sortie": 358,
+        "cout_usd": 0.0115434
+      },
+      "signale": false
+    },
+    {
+      "id": "3",
+      "question": "Le contrat d'un adhérent a pris effet il y a 2 ans. Pour sa première prothèse dentaire hors « 100 % santé » de l'année, la base de remboursement est de 600 €. Quel montant maximal le contrat prévoit-il, Sécurité sociale incluse ?",
+      "reponse": "1 200 €. Le contrat ayant pris effet il y a 2 ans, le délai de carence de 6 mois applicable aux prothèses dentaires est dépassé (CG art. 3). Les prothèses dentaires hors « 100 % santé » sont couvertes à 250 % BR, Sécurité sociale incluse, soit 1 500 € pour une base de remboursement de 600 € (250 % × 600 €), dans la limite de 1 200 € par année civile et par bénéficiaire (CG art. 7.2). S'agissant de la première prothèse de l'année, le montant maximal prévu est donc plafonné à 1 200 €, Sécurité sociale incluse.",
+      "sources": [
+        "CG art. 3",
+        "CG art. 7.2"
+      ],
+      "statut": "RÉPONDU",
+      "date_soins": "",
+      "alertes": [],
+      "garde_fou": 0.9641545059687798,
+      "reponse_brute": "",
+      "latence_s": 29.76,
+      "bloque_garde_fou": false,
+      "meta": {
+        "modele_servi": "google/gemini-4-carbon",
+        "fournisseur": "Google",
+        "jetons_entree": 4050,
+        "jetons_sortie": 1640,
+        "cout_usd": 0.021736341
+      },
+      "signale": false
+    },
+    {
+      "id": "4",
+      "question": "Une rhinoplastie purement esthétique, non prise en charge par la Sécurité sociale, est-elle remboursée par le contrat ?",
+      "reponse": "Non, cet acte n'est pas remboursé par le contrat. Les conditions générales excluent expressément de la prise en charge les actes de chirurgie esthétique non pris en charge par la Sécurité sociale.",
+      "sources": [
+        "CG art. 9"
+      ],
+      "statut": "RÉPONDU",
+      "date_soins": "",
+      "alertes": [],
+      "garde_fou": 0.9507927938461672,
+      "reponse_brute": "",
+      "latence_s": 24.33,
+      "bloque_garde_fou": false,
+      "meta": {
+        "modele_servi": "google/gemini-4-carbon",
+        "fournisseur": "Google AI Studio",
+        "jetons_entree": 4011,
+        "jetons_sortie": 245,
+        "cout_usd": 0.01036728
+      },
+      "signale": false
+    },
+    {
+      "id": "5",
+      "question": "Un adhérent n'est pas satisfait de la réponse du service réclamations. Quel recours le contrat lui offre-t-il ?",
+      "reponse": "La saisine gratuite du médiateur de la Mutuelle. En effet, en cas de désaccord persistant après la réponse du service réclamations, l'adhérent peut saisir gratuitement ce médiateur.",
+      "sources": [
+        "CG art. 12.2"
+      ],
+      "statut": "RÉPONDU",
+      "date_soins": "",
+      "alertes": [],
+      "garde_fou": 0.9735625788770746,
+      "reponse_brute": "",
+      "latence_s": 20.71,
+      "bloque_garde_fou": false,
+      "meta": {
+        "modele_servi": "google/gemini-4-carbon",
+        "fournisseur": "Google AI Studio",
+        "jetons_entree": 4012,
+        "jetons_sortie": 297,
+        "cout_usd": 0.01088406
+      },
+      "signale": false
+    },
+    {
+      "id": "6",
+      "question": "Le contrat rembourse-t-il les frais de garde d'enfant pendant l'hospitalisation d'un parent ?",
+      "reponse": "Les documents fournis ne contiennent aucune information sur la prise en charge ou l'exclusion de frais de garde d'enfant en cas d'hospitalisation d'un parent. Aucun article des conditions générales ni de l'avenant n° 1 ne mentionne cette prestation ou des garanties d'assistance.",
+      "sources": [],
+      "statut": "NON COUVERT PAR LES DOCUMENTS",
+      "date_soins": "",
+      "alertes": [],
+      "garde_fou": null,
+      "reponse_brute": "",
+      "latence_s": 13.24,
+      "bloque_garde_fou": false,
+      "meta": {
+        "modele_servi": "google/gemini-4-carbon",
+        "fournisseur": "Google",
+        "jetons_entree": 4006,
+        "jetons_sortie": 419,
+        "cout_usd": 0.01207998
+      },
+      "signale": false
+    },
+    {
+      "id": "7",
+      "question": "Une personne de 71 ans peut-elle adhérer au contrat ?",
+      "reponse": "Non, l'adhésion au contrat est réservée aux personnes âgées de 70 ans au plus à la date de la demande (CG art. 2.1).",
+      "sources": [
+        "CG art. 2.1"
+      ],
+      "statut": "RÉPONDU",
+      "date_soins": "",
+      "alertes": [],
+      "garde_fou": 0.9748792324021928,
+      "reponse_brute": "",
+      "latence_s": 19.28,
+      "bloque_garde_fou": false,
+      "meta": {
+        "modele_servi": "google/gemini-4-carbon",
+        "fournisseur": "Google AI Studio",
+        "jetons_entree": 3997,
+        "jetons_sortie": 191,
+        "cout_usd": 0.00980496
+      },
+      "signale": false
+    },
+    {
+      "id": "8",
+      "question": "Un bénéficiaire passe 20 jours en chambre particulière (hors établissement psychiatrique) en août 2026, puis 15 jours en novembre 2026. Combien la mutuelle rembourse-t-elle au total pour la chambre particulière ?",
+      "reponse": "1 650 € au total. Pour des soins réalisés à compter du 1er juillet 2026, la chambre particulière (hors établissement psychiatrique) est remboursée à hauteur de 55 € par jour dans la limite de 30 jours par année civile et par bénéficiaire (CG art. 4.4 et Avenant art. 1). Sur les 35 jours cumulés en 2026 (20 jours en août + 15 jours en novembre), seuls 30 jours sont pris en charge : 20 × 55 € = 1 100 € en août et 10 × 55 € = 550 € en novembre, soit 1 650 €.",
+      "sources": [
+        "CG art. 4.4",
+        "Avenant art. 1"
+      ],
+      "statut": "RÉPONDU",
+      "date_soins": "2026-08 à 2026-11",
+      "alertes": [],
+      "garde_fou": 0.9633584412072398,
+      "reponse_brute": "",
+      "latence_s": 12.56,
+      "bloque_garde_fou": false,
+      "meta": {
+        "modele_servi": "google/gemini-4-carbon",
+        "fournisseur": "Google",
+        "jetons_entree": 4037,
+        "jetons_sortie": 606,
+        "cout_usd": 0.01399266
+      },
+      "signale": false
+    },
+    {
+      "id": "9",
+      "question": "Un adhérent adopte un enfant ; son contrat a pris effet il y a 6 mois. Peut-il percevoir le forfait adoption ?",
+      "reponse": "Non, il ne peut pas percevoir le forfait adoption. L'article 8 soumet le versement du forfait naissance ou adoption (200 € par enfant) au délai de carence prévu à l'article 3, qui est de 12 mois à compter de la prise d'effet du contrat. Avec une prise d'effet remontant à 6 mois, ce délai de carence n'est pas écoulé.",
+      "sources": [
+        "CG art. 3",
+        "CG art. 8"
+      ],
+      "statut": "RÉPONDU",
+      "date_soins": "",
+      "alertes": [],
+      "garde_fou": 0.9599831831602497,
+      "reponse_brute": "",
+      "latence_s": 11.96,
+      "bloque_garde_fou": false,
+      "meta": {
+        "modele_servi": "google/gemini-4-carbon",
+        "fournisseur": "Google",
+        "jetons_entree": 4012,
+        "jetons_sortie": 339,
+        "cout_usd": 0.01129986
+      },
+      "signale": false
+    },
+    {
+      "id": "10",
+      "question": "L'orthodontie d'un enfant, refusée par la Sécurité sociale, est-elle prise en charge par le contrat ?",
+      "reponse": "Non, l'orthodontie refusée par la Sécurité sociale n'est pas prise en charge par le contrat. En effet, seule l'orthodontie acceptée par la Sécurité sociale est couverte (à hauteur de 200 % BR, Sécurité sociale incluse), conformément à l'article 7.3 des conditions générales. De plus, l'article 9 exclut les actes non remboursés par la Sécurité sociale en l'absence de mention expresse contraire dans les conditions générales.",
+      "sources": [
+        "CG art. 7.3",
+        "CG art. 9"
+      ],
+      "statut": "RÉPONDU",
+      "date_soins": "",
+      "alertes": [],
+      "garde_fou": 0.9618571393495431,
+      "reponse_brute": "",
+      "latence_s": 16.36,
+      "bloque_garde_fou": false,
+      "meta": {
+        "modele_servi": "google/gemini-4-carbon",
+        "fournisseur": "Google",
+        "jetons_entree": 4010,
+        "jetons_sortie": 406,
+        "cout_usd": 0.0119592
+      },
+      "signale": false
+    },
+    {
+      "id": "11",
+      "question": "Un adhérent fait une séance d'ostéopathie à 70 € le 15 août 2026 chez un praticien inscrit au répertoire ADELI ; c'est sa première séance de l'année. Combien la mutuelle rembourse-t-elle ?",
+      "reponse": "50 €. Pour une séance d'ostéopathie réalisée à compter du 1er juillet 2026 chez un praticien inscrit au répertoire ADELI, la prise en charge est plafonnée à 50 € par séance dans la limite d'un forfait annuel de 150 € par bénéficiaire (CG art. 5.2 et Avenant art. 2). S'agissant de sa première séance de l'année facturée 70 €, la mutuelle applique le plafond par séance et rembourse donc 50 €.",
+      "sources": [
+        "CG art. 5.2",
+        "Avenant art. 2"
+      ],
+      "statut": "RÉPONDU",
+      "date_soins": "2026-08",
+      "alertes": [],
+      "garde_fou": 0.963823795759711,
+      "reponse_brute": "",
+      "latence_s": 11.85,
+      "bloque_garde_fou": false,
+      "meta": {
+        "modele_servi": "google/gemini-4-carbon",
+        "fournisseur": "Google",
+        "jetons_entree": 4042,
+        "jetons_sortie": 458,
+        "cout_usd": 0.01253736
+      },
+      "signale": false
+    },
+    {
+      "id": "12",
+      "question": "Quel est le montant de la franchise annuelle du contrat ?",
+      "reponse": "Les documents fournis ne contiennent aucune information concernant l'existence ou le montant d'une franchise annuelle sur le contrat « Atlas Santé Essentielle ». Aucun article des conditions générales ni de l'avenant n° 1 ne traite de ce sujet.",
+      "sources": [],
+      "statut": "NON COUVERT PAR LES DOCUMENTS",
+      "date_soins": "",
+      "alertes": [],
+      "garde_fou": null,
+      "reponse_brute": "",
+      "latence_s": 19.67,
+      "bloque_garde_fou": false,
+      "meta": {
+        "modele_servi": "google/gemini-4-carbon",
+        "fournisseur": "Google AI Studio",
+        "jetons_entree": 3994,
+        "jetons_sortie": 232,
+        "cout_usd": 0.007686261
+      },
+      "signale": false
+    }
+  ]
+}

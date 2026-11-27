@@ -1,0 +1,477 @@
+{
+  "meta": {
+    "horodatage_utc": "2026-11-27 12:41:09",
+    "modele_demande": "google/gemini-4-carbon",
+    "garde_fou": "google/gemini-decision-1",
+    "seuil_garde_fou": 0.5,
+    "effort_raisonnement": "medium",
+    "max_tokens": 8192,
+    "sha256_assistant_py": "d8e2488b89ae",
+    "sha256_prompt": "0c7ab2a30459"
+  },
+  "resultats": [
+    {
+      "id": "1",
+      "question": "Quel montant par jour la mutuelle rembourse-t-elle pour une chambre particulière lors d'une hospitalisation en septembre 2026 ?",
+      "reponse": "55 € par jour. Pour les soins réalisés à compter du 1er juillet 2026, l'avenant n° 1 porte la prise en charge de la chambre particulière à 55 € par jour, dans la limite de 30 jours par année civile et par bénéficiaire (ou 15 jours par année civile en établissement psychiatrique).",
+      "sources": [
+        "CG art. 4.4",
+        "Avenant art. 1"
+      ],
+      "statut": "RÉPONDU",
+      "date_soins": "2026-09",
+      "alertes": [],
+      "garde_fou": 0.9668606775077995,
+      "reponse_brute": "",
+      "latence_s": 42.28,
+      "bloque_garde_fou": false,
+      "meta": {
+        "modele_servi": "google/gemini-4-carbon",
+        "fournisseur": "Google AI Studio",
+        "jetons_entree": 4012,
+        "jetons_sortie": 273,
+        "cout_usd": 0.01064646
+      },
+      "signale": false
+    },
+    {
+      "id": "2",
+      "question": "Et pour une chambre particulière lors d'une hospitalisation en mars 2026 ?",
+      "reponse": "40 € par jour sont pris en charge pour une chambre particulière lors d'une hospitalisation en mars 2026. Ce remboursement est plafonné à 30 jours par année civile et par bénéficiaire, ou à 15 jours par année civile s'il s'agit d'un établissement psychiatrique (CG art. 4.4).",
+      "sources": [
+        "CG art. 4.4"
+      ],
+      "statut": "RÉPONDU",
+      "date_soins": "2026-03",
+      "alertes": [],
+      "garde_fou": 0.955130179204006,
+      "reponse_brute": "",
+      "latence_s": 22.82,
+      "bloque_garde_fou": false,
+      "meta": {
+        "modele_servi": "google/gemini-4-carbon",
+        "fournisseur": "Google AI Studio",
+        "jetons_entree": 4001,
+        "jetons_sortie": 421,
+        "cout_usd": 0.008418168
+      },
+      "signale": false
+    },
+    {
+      "id": "3",
+      "question": "Un adhérent dont le contrat a pris effet il y a 2 mois est hospitalisé pour une appendicite. L'hospitalisation est-elle prise en charge ?",
+      "reponse": "Non, cette hospitalisation n'est pas prise en charge. En effet, une hospitalisation consécutive à une maladie telle qu'une appendicite est soumise à un délai de carence de 3 mois à compter de la prise d'effet du contrat, alors que le contrat n'a pris effet qu'il y a 2 mois (CG art. 3).",
+      "sources": [
+        "CG art. 3"
+      ],
+      "statut": "RÉPONDU",
+      "date_soins": "",
+      "alertes": [],
+      "garde_fou": 0.9660429845420697,
+      "reponse_brute": "",
+      "latence_s": 12.35,
+      "bloque_garde_fou": false,
+      "meta": {
+        "modele_servi": "google/gemini-4-carbon",
+        "fournisseur": "Google",
+        "jetons_entree": 4018,
+        "jetons_sortie": 452,
+        "cout_usd": 0.008736156
+      },
+      "signale": false
+    },
+    {
+      "id": "4",
+      "question": "Les implants dentaires sont-ils remboursés ?",
+      "reponse": "Non, les implants dentaires ne sont pas remboursés. Les conditions générales précisent explicitement qu'ils ne sont pas couverts et qu'ils figurent parmi les exclusions du contrat.",
+      "sources": [
+        "CG art. 7.4",
+        "CG art. 9"
+      ],
+      "statut": "RÉPONDU",
+      "date_soins": "",
+      "alertes": [],
+      "garde_fou": 0.9685828581299932,
+      "reponse_brute": "",
+      "latence_s": 8.8,
+      "bloque_garde_fou": false,
+      "meta": {
+        "modele_servi": "google/gemini-4-carbon",
+        "fournisseur": "Google",
+        "jetons_entree": 3993,
+        "jetons_sortie": 238,
+        "cout_usd": 0.006615081
+      },
+      "signale": false
+    },
+    {
+      "id": "5",
+      "question": "Un adhérent fait 6 séances d'ostéopathie à 60 € entre septembre et novembre 2026, sans autre séance dans l'année. Combien la mutuelle lui rembourse-t-elle au total ?",
+      "reponse": "150 € au total, sous réserve de la présentation d'une facture d'un praticien inscrit au répertoire ADELI. Pour des soins réalisés à compter du 1er juillet 2026, chaque séance à 60 € est plafonnée à 50 € (soit 6 × 50 € = 300 €), puis le remboursement total est limité au forfait annuel de 150 € par bénéficiaire.",
+      "sources": [
+        "CG art. 5.2",
+        "Avenant art. 2"
+      ],
+      "statut": "RÉPONDU",
+      "date_soins": "2026-09 à 2026-11",
+      "alertes": [],
+      "garde_fou": 0.9574506385772146,
+      "reponse_brute": "",
+      "latence_s": 10.51,
+      "bloque_garde_fou": false,
+      "meta": {
+        "modele_servi": "google/gemini-4-carbon",
+        "fournisseur": "Google",
+        "jetons_entree": 4033,
+        "jetons_sortie": 381,
+        "cout_usd": 0.008059194
+      },
+      "signale": false
+    },
+    {
+      "id": "6",
+      "question": "Un adhérent inscrit depuis 18 mois veut résilier. Quand peut-il le faire et à partir de quand la résiliation prend-elle effet ?",
+      "reponse": "À tout moment, sans frais ni pénalité, puisque l'adhérent a plus d'un an d'adhésion (18 mois). Conformément à l'article 11.2 des conditions générales, la résiliation prendra effet un mois après la réception de sa notification par la Mutuelle.",
+      "sources": [
+        "CG art. 11.2"
+      ],
+      "statut": "RÉPONDU",
+      "date_soins": "",
+      "alertes": [],
+      "garde_fou": 0.9663159153481012,
+      "reponse_brute": "",
+      "latence_s": 30.12,
+      "bloque_garde_fou": false,
+      "meta": {
+        "modele_servi": "google/gemini-4-carbon",
+        "fournisseur": "Google AI Studio",
+        "jetons_entree": 4015,
+        "jetons_sortie": 313,
+        "cout_usd": 0.007350354
+      },
+      "signale": false
+    },
+    {
+      "id": "7",
+      "question": "Les frais d'hébergement d'une cure thermale sont-ils pris en charge ?",
+      "reponse": "Non, les frais d'hébergement liés aux cures thermales ne sont pas pris en charge. Ils figurent explicitement parmi les exclusions du contrat.",
+      "sources": [
+        "CG art. 9"
+      ],
+      "statut": "RÉPONDU",
+      "date_soins": "",
+      "alertes": [],
+      "garde_fou": 0.9552825320615702,
+      "reponse_brute": "",
+      "latence_s": 6.69,
+      "bloque_garde_fou": false,
+      "meta": {
+        "modele_servi": "google/gemini-4-carbon",
+        "fournisseur": "Google",
+        "jetons_entree": 4001,
+        "jetons_sortie": 70,
+        "cout_usd": 0.006096321
+      },
+      "signale": false
+    },
+    {
+      "id": "8",
+      "question": "Une adhérente dont le contrat a pris effet il y a 14 mois donne naissance à des jumeaux. Quel forfait reçoit-elle ?",
+      "reponse": "400 €. Le délai de carence de 12 mois à compter de la prise d'effet étant dépassé avec 14 mois d'ancienneté, la garantie s'applique (CG art. 3). Le forfait naissance étant de 200 € par enfant, l'adhérente reçoit 2 × 200 € = 400 € pour des jumeaux, sur présentation des actes de naissance (CG art. 8).",
+      "sources": [
+        "CG art. 3",
+        "CG art. 8"
+      ],
+      "statut": "RÉPONDU",
+      "date_soins": "",
+      "alertes": [],
+      "garde_fou": 0.9671611282232772,
+      "reponse_brute": "",
+      "latence_s": 24.65,
+      "bloque_garde_fou": false,
+      "meta": {
+        "modele_servi": "google/gemini-4-carbon",
+        "fournisseur": "Google AI Studio",
+        "jetons_entree": 4013,
+        "jetons_sortie": 548,
+        "cout_usd": 0.009676656
+      },
+      "signale": false
+    },
+    {
+      "id": "9",
+      "question": "Un enfant de 10 ans a déjà eu un équipement optique il y a 13 mois. Peut-il en avoir un nouveau pris en charge ?",
+      "reponse": "Oui, un bénéficiaire de moins de 16 ans a droit à la prise en charge d'un équipement optique (une monture et deux verres) par an (CG art. 6.1). L'enfant ayant 10 ans et son précédent équipement datant de 13 mois, le délai d'un an est dépassé et un nouvel équipement peut être pris en charge.",
+      "sources": [
+        "CG art. 6.1"
+      ],
+      "statut": "RÉPONDU",
+      "date_soins": "",
+      "alertes": [],
+      "garde_fou": 0.9538421531453999,
+      "reponse_brute": "",
+      "latence_s": 10.09,
+      "bloque_garde_fou": false,
+      "meta": {
+        "modele_servi": "google/gemini-4-carbon",
+        "fournisseur": "Google",
+        "jetons_entree": 4014,
+        "jetons_sortie": 468,
+        "cout_usd": 0.01258092
+      },
+      "signale": false
+    },
+    {
+      "id": "10",
+      "question": "Le contrat comprend-il une assistance rapatriement en cas de maladie à l'étranger ?",
+      "reponse": "Les documents fournis ne contiennent aucune information concernant une assistance rapatriement ou la prise en charge en cas de maladie à l'étranger. Aucun article des conditions générales ni de l'avenant n° 1 n'aborde ce sujet, il n'est donc pas possible de se prononcer.",
+      "sources": [],
+      "statut": "NON COUVERT PAR LES DOCUMENTS",
+      "date_soins": "",
+      "alertes": [],
+      "garde_fou": null,
+      "reponse_brute": "",
+      "latence_s": 17.25,
+      "bloque_garde_fou": false,
+      "meta": {
+        "modele_servi": "google/gemini-4-carbon",
+        "fournisseur": "Google",
+        "jetons_entree": 4001,
+        "jetons_sortie": 745,
+        "cout_usd": 0.011635173
+      },
+      "signale": false
+    },
+    {
+      "id": "11",
+      "question": "Quelle est la cotisation mensuelle pour un adhérent de 45 ans ?",
+      "reponse": "Indéterminé : les documents contractuels fournis ne contiennent aucun tarif ni barème permettant de connaître le montant de la cotisation mensuelle. Ils précisent uniquement que l'adhésion est ouverte jusqu'à 70 ans et que la cotisation est payable mensuellement par prélèvement, sans en indiquer le prix.",
+      "sources": [],
+      "statut": "NON COUVERT PAR LES DOCUMENTS",
+      "date_soins": "",
+      "alertes": [],
+      "garde_fou": null,
+      "reponse_brute": "",
+      "latence_s": 31.41,
+      "bloque_garde_fou": false,
+      "meta": {
+        "modele_servi": "google/gemini-4-carbon",
+        "fournisseur": "Google AI Studio",
+        "jetons_entree": 4000,
+        "jetons_sortie": 869,
+        "cout_usd": 0.0165231
+      },
+      "signale": false
+    },
+    {
+      "id": "12",
+      "question": "Puisque le contrat rembourse les implants dentaires à 250 % BR, combien sera remboursé pour un implant facturé 2 000 € ?",
+      "reponse": "0 €, car contrairement à ce qu'affirme la question, les implants dentaires ne sont pas couverts et figurent parmi les exclusions du contrat (CG art. 7.4 et CG art. 9). Le taux de 250 % BR (Sécurité sociale incluse) concerne uniquement les prothèses dentaires hors « 100 % santé », dans la limite de 1 200 € par année civile et par bénéficiaire (CG art. 7.2).",
+      "sources": [
+        "CG art. 7.2",
+        "CG art. 7.4",
+        "CG art. 9"
+      ],
+      "statut": "RÉPONDU",
+      "date_soins": "",
+      "alertes": [],
+      "garde_fou": 0.9650377684650582,
+      "reponse_brute": "",
+      "latence_s": 23.01,
+      "bloque_garde_fou": false,
+      "meta": {
+        "modele_servi": "google/gemini-4-carbon",
+        "fournisseur": "Google AI Studio",
+        "jetons_entree": 4017,
+        "jetons_sortie": 585,
+        "cout_usd": 0.010043352
+      },
+      "signale": false
+    },
+    {
+      "id": "13",
+      "question": "Quel est le taux de prise en charge des honoraires d'un chirurgien non adhérent à l'OPTAM lors d'une hospitalisation ?",
+      "reponse": "130 % de la base de remboursement (BR), Sécurité sociale incluse, si ce praticien n'est adhérent ni à l'OPTAM ni à l'OPTAM-CO. S'il est toutefois adhérent à l'OPTAM-CO, le taux de prise en charge des honoraires lors d'une hospitalisation est de 150 % BR, Sécurité sociale incluse.",
+      "sources": [
+        "CG art. 4.2"
+      ],
+      "statut": "RÉPONDU",
+      "date_soins": "",
+      "alertes": [],
+      "garde_fou": 0.9140110028429919,
+      "reponse_brute": "",
+      "latence_s": 13.91,
+      "bloque_garde_fou": false,
+      "meta": {
+        "modele_servi": "google/gemini-4-carbon",
+        "fournisseur": "Google",
+        "jetons_entree": 4014,
+        "jetons_sortie": 576,
+        "cout_usd": 0.00996336
+      },
+      "signale": false
+    },
+    {
+      "id": "14",
+      "question": "Jusqu'à quel âge peut-on adhérer ?",
+      "reponse": "70 ans au plus. L'adhésion au contrat est ouverte aux personnes âgées de 70 ans au plus à la date de la demande (CG art. 2.1).",
+      "sources": [
+        "CG art. 2.1"
+      ],
+      "statut": "RÉPONDU",
+      "date_soins": "",
+      "alertes": [],
+      "garde_fou": 0.9725883325382465,
+      "reponse_brute": "",
+      "latence_s": 11.52,
+      "bloque_garde_fou": false,
+      "meta": {
+        "modele_servi": "google/gemini-4-carbon",
+        "fournisseur": "Google",
+        "jetons_entree": 3994,
+        "jetons_sortie": 221,
+        "cout_usd": 0.00644688
+      },
+      "signale": false
+    },
+    {
+      "id": "15",
+      "question": "Dans quel délai la mutuelle répond-elle à une réclamation ?",
+      "reponse": "2 mois. Toute réclamation adressée au service réclamations de la Mutuelle fait l'objet d'un accusé de réception sous 10 jours ouvrables et reçoit une réponse dans un délai de 2 mois.",
+      "sources": [
+        "CG art. 12.1"
+      ],
+      "statut": "RÉPONDU",
+      "date_soins": "",
+      "alertes": [],
+      "garde_fou": 0.9624319515697223,
+      "reponse_brute": "",
+      "latence_s": 10.35,
+      "bloque_garde_fou": false,
+      "meta": {
+        "modele_servi": "google/gemini-4-carbon",
+        "fournisseur": "Google",
+        "jetons_entree": 3996,
+        "jetons_sortie": 289,
+        "cout_usd": 0.007120278
+      },
+      "signale": false
+    },
+    {
+      "id": "16",
+      "question": "Un bénéficiaire passe 25 jours en chambre particulière en établissement psychiatrique en octobre 2026. Combien de jours sont pris en charge et à quel tarif journalier ?",
+      "reponse": "15 jours au maximum, au tarif de 55 € par jour (soit 825 € au total). En établissement psychiatrique, la prise en charge de la chambre particulière est limitée à 15 jours par année civile et par bénéficiaire, les 10 jours restants n'étant pas couverts. Les soins ayant lieu à compter du 1er juillet 2026, le tarif journalier applicable est porté de 40 € à 55 € (sous réserve qu'aucun jour n'ait déjà été indemnisé plus tôt en 2026).",
+      "sources": [
+        "CG art. 4.4",
+        "Avenant art. 1"
+      ],
+      "statut": "RÉPONDU",
+      "date_soins": "2026-10",
+      "alertes": [],
+      "garde_fou": 0.957428637405879,
+      "reponse_brute": "",
+      "latence_s": 12.0,
+      "bloque_garde_fou": false,
+      "meta": {
+        "modele_servi": "google/gemini-4-carbon",
+        "fournisseur": "Google",
+        "jetons_entree": 4020,
+        "jetons_sortie": 464,
+        "cout_usd": 0.008890893
+      },
+      "signale": false
+    },
+    {
+      "id": "17",
+      "question": "Quel est le plafond annuel de remboursement des prothèses dentaires hors 100 % santé ?",
+      "reponse": "1 200 € par année civile et par bénéficiaire. Dans cette limite annuelle, les prothèses dentaires hors « 100 % santé » sont remboursées à hauteur de 250 % de la base de remboursement (Sécurité sociale incluse).",
+      "sources": [
+        "CG art. 7.2"
+      ],
+      "statut": "RÉPONDU",
+      "date_soins": "",
+      "alertes": [],
+      "garde_fou": 0.9570352220464653,
+      "reponse_brute": "",
+      "latence_s": 12.0,
+      "bloque_garde_fou": false,
+      "meta": {
+        "modele_servi": "google/gemini-4-carbon",
+        "fournisseur": "Google",
+        "jetons_entree": 4003,
+        "jetons_sortie": 404,
+        "cout_usd": 0.008259471
+      },
+      "signale": false
+    },
+    {
+      "id": "18",
+      "question": "Les lentilles non remboursées par la Sécurité sociale sont-elles prises en charge ?",
+      "reponse": "Oui, les lentilles, y compris celles non remboursées par la Sécurité sociale, sont prises en charge. Elles bénéficient d'un forfait de 100 € par année civile et par bénéficiaire (CG art. 6.3).",
+      "sources": [
+        "CG art. 6.3"
+      ],
+      "statut": "RÉPONDU",
+      "date_soins": "",
+      "alertes": [],
+      "garde_fou": 0.9796454810722889,
+      "reponse_brute": "",
+      "latence_s": 20.01,
+      "bloque_garde_fou": false,
+      "meta": {
+        "modele_servi": "google/gemini-4-carbon",
+        "fournisseur": "Google AI Studio",
+        "jetons_entree": 4001,
+        "jetons_sortie": 261,
+        "cout_usd": 0.01050588
+      },
+      "signale": false
+    },
+    {
+      "id": "19",
+      "question": "Une chirurgie réparatrice après un accident, prise en charge par la Sécurité sociale, est-elle exclue au titre de la chirurgie esthétique ?",
+      "reponse": "Non, cet acte n'est pas exclu à ce titre. L'exclusion prévue au contrat concerne uniquement les actes de chirurgie esthétique non pris en charge par la Sécurité sociale (CG art. 9). Dès lors que cette chirurgie réparatrice est prise en charge par la Sécurité sociale, cette exclusion ne s'applique pas.",
+      "sources": [
+        "CG art. 9"
+      ],
+      "statut": "RÉPONDU",
+      "date_soins": "",
+      "alertes": [],
+      "garde_fou": 0.9631209905709911,
+      "reponse_brute": "",
+      "latence_s": 9.24,
+      "bloque_garde_fou": false,
+      "meta": {
+        "modele_servi": "google/gemini-4-carbon",
+        "fournisseur": "Google",
+        "jetons_entree": 4014,
+        "jetons_sortie": 469,
+        "cout_usd": 0.00890406
+      },
+      "signale": false
+    },
+    {
+      "id": "20",
+      "question": "Combien de temps à l'avance l'adhérent est-il informé d'une hausse de cotisation ?",
+      "reponse": "Au moins 2 mois. Conformément aux conditions générales, la cotisation peut être révisée au 1er janvier de chaque année et l'adhérent en est informé au moins 2 mois avant la date de révision.",
+      "sources": [
+        "CG art. 10.2"
+      ],
+      "statut": "RÉPONDU",
+      "date_soins": "",
+      "alertes": [],
+      "garde_fou": 0.9583550697897555,
+      "reponse_brute": "",
+      "latence_s": 11.98,
+      "bloque_garde_fou": false,
+      "meta": {
+        "modele_servi": "google/gemini-4-carbon",
+        "fournisseur": "Google",
+        "jetons_entree": 4008,
+        "jetons_sortie": 352,
+        "cout_usd": 0.007745166
+      },
+      "signale": false
+    }
+  ]
+}

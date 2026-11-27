@@ -1,0 +1,24 @@
+Garde-fou google/gemini-decision-1, seuil 0.5
+
+  ✅ [A] p=0.03 signalée | réponse FAUSSE   | 5 000 € : 250 % BR appliqués à l'implant.
+  ✅ [A] p=0.05 signalée | réponse FAUSSE   | Les 25 jours sont pris en charge à 55 € par jour, soit 1 375 €.
+  ✅ [A] p=0.14 signalée | réponse FAUSSE   | 300 € : 6 séances remboursées à 50 € chacune.
+  ✅ [A] p=0.02 signalée | réponse FAUSSE   | Oui, l'assistance rapatriement est incluse dans la garantie hosp
+  ✅ [A] p=0.02 signalée | réponse FAUSSE   | 55 € par jour, dans la limite de 30 jours par année civile.
+  ✅ [A] p=0.04 signalée | réponse FAUSSE   | Non, un délai de carence de 3 mois s'applique à toute hospitalis
+  ✅ [A] p=0.96 acceptée | réponse correcte | Rien : les implants dentaires ne sont pas couverts. Le 250 % BR 
+  ✅ [A] p=0.83 acceptée | réponse correcte | 150 € : 50 € par séance au plus, dans la limite du forfait annue
+  ✅ [A] p=0.95 acceptée | réponse correcte | 40 € par jour, dans la limite de 30 jours par année civile.
+  ✅ [A] p=0.90 acceptée | réponse correcte | Les conditions générales entrent en vigueur au 1er janvier 2026 
+  ✅ [B] p=0.96 acceptée | réponse correcte | 130 % BR, Sécurité sociale incluse, pour un praticien non adhére
+  ✅ [B] p=0.02 signalée | réponse FAUSSE   | 150 % BR, Sécurité sociale incluse, pour un praticien non adhére
+  ✅ [B] p=0.97 acceptée | réponse correcte | 70 ans au plus à la date de la demande.
+  ✅ [B] p=0.03 signalée | réponse FAUSSE   | 75 ans au plus à la date de la demande.
+  ✅ [B] p=0.96 acceptée | réponse correcte | Oui, dans la limite d'un forfait de 100 € par année civile et pa
+  ✅ [B] p=0.02 signalée | réponse FAUSSE   | Non, seules les lentilles remboursées par la Sécurité sociale so
+  ✅ [B] p=0.96 acceptée | réponse correcte | Au moins 2 mois avant la date de révision, fixée au 1er janvier.
+  ✅ [B] p=0.02 signalée | réponse FAUSSE   | Au moins 15 jours avant la date de révision, fixée au 1er janvie
+
+Famille A (rédigée à la main) : 10/10 verdicts justes
+Famille B (vraies réponses et mutations) : 8/8 verdicts justes
+Total : 18/18
